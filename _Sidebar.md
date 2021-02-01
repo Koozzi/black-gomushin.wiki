@@ -1,2 +1,2 @@
-# 👣 black-gomushin
+# 👣 Black gomushin
 ## 💻 Sprint
