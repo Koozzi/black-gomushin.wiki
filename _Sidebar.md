@@ -10,7 +10,7 @@
     <ul>
       <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-01-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-01</a></li>
       <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-02-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-02</a></li>
-      <li><a href="">02-03</a></li>
+      <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-03-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-03</a></li>
       <li><a href="">02-04</a></li>
     </ul>
   </div>
