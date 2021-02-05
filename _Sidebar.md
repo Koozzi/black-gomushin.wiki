@@ -12,6 +12,21 @@
       <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-02-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-02</a></li>
       <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-03-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-03</a></li>
       <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-04-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-04</a></li>
+      <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-05-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-05</a></li>
+      <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-06-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-06</a></li>
+    </ul>
+  </div>
+
+  <summary><b>Week 2</b></summary>
+  <div markdown="1">
+    <ul>
+      <li><a href="">02-07</a></li>
+      <li><a href="">02-08</a></li>
+      <li><a href="">02-09</a></li>
+      <li><a href="">02-10</a></li>
+      <li><a href="">02-11</a></li>
+      <li><a href="">02-12</a></li>
+      <li><a href="">02-13</a></li>
     </ul>
   </div>
 </details> 
