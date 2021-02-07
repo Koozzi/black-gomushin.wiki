@@ -1,9 +1,16 @@
 # 👣 Black gomushin
 
 ### 💻 Sprint
-[Sprint 1](https://www.notion.so/2021-01-31-728bd29071594451a119471358c98368)
+<details>
+  <summary><b>meeting</b></summary>
+  <div markdown="1">
+    <ul>
+      <li><a href="https://www.notion.so/2021-01-31-728bd29071594451a119471358c98368">Sprint 1</a></li>
+      <li><a href="https://www.notion.so/2021-02-07-d0d777669cdd4d9a83e727c170ea35b9">Sprint 2</a></li>
+    </ul>
+  </div>
+</details>
 
-[Sprint 2](https://www.notion.so/2021-02-07-d0d777669cdd4d9a83e727c170ea35b9)
 
 
 ### 🔥 작업내역 정리
