@@ -5,8 +5,8 @@
   <summary><b>meeting</b></summary>
   <div markdown="1">
     <ul>
-      <li><a href="https://www.notion.so/2021-01-31-728bd29071594451a119471358c98368">Sprint 1</a></li>
-      <li><a href="https://www.notion.so/2021-02-07-d0d777669cdd4d9a83e727c170ea35b9">Sprint 2</a></li>
+      <li><a href="https://github.com/Koozzi/black-gomushin/wiki/1-meeting-2021-01-31">Meeting 1</a></li>
+      <li><a href="https://github.com/Koozzi/black-gomushin/wiki/2-meeting-2021-02-07">Meeting 2</a></li>
     </ul>
   </div>
 </details>
