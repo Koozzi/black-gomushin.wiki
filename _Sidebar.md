@@ -31,7 +31,7 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li><a href="">02-07</a></li>
+      <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-07-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-07</a></li>
       <li><a href="">02-08</a></li>
       <li><a href="">02-09</a></li>
       <li><a href="">02-10</a></li>
