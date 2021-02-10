@@ -34,7 +34,7 @@
       <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-07-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-07</a></li>
       <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-08-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-08</a></li>
       <li><a href="">02-09</a></li>
-      <li><a href="">02-10</a></li>
+      <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-10-%EC%9E%91%EC%96%B5%EB%82%B4%EC%97%AD">02-10</a></li>
       <li><a href="">02-11</a></li>
       <li><a href="">02-12</a></li>
       <li><a href="">02-13</a></li>
