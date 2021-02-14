@@ -41,3 +41,17 @@
     </ul>
   </div>
 </details> 
+<details>
+  <summary><b>Week 3</b></summary>
+  <div markdown="1">
+    <ul>
+      <li><a href="">02-14</a></li>
+      <li><a href="">02-15</a></li>
+      <li><a href="">02-16</a></li>
+      <li><a href="">02-17</a></li>
+      <li><a href="">02-18</a></li>
+      <li><a href="">02-19</a></li>
+      <li><a href="">02-20</a></li>
+    </ul>
+  </div>
+</details> 
