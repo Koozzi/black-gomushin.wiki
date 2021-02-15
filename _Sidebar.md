@@ -47,7 +47,7 @@
   <div markdown="1">
     <ul>
       <li><a href="">02-14</a></li>
-      <li><a href="">02-15</a></li>
+      <li><a href="https://github.com/Koozzi/black-gomushin/wiki/02-15-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD">02-15</a></li>
       <li><a href="">02-16</a></li>
       <li><a href="">02-17</a></li>
       <li><a href="">02-18</a></li>
